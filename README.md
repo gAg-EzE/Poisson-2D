@@ -1,18 +1,14 @@
 # 2D Poisson Solver with HDF5 Storage and ParaView Export
 
-> **Status:** only this README is online for now. The source code, results and figures described below have not been uploaded yet.
-
 Finite-difference solution of the 2D Poisson equation on the unit square, with a convergence study,
 results stored in a hierarchical **HDF5** file and exported to **VTK** (`.vtu`) for visualisation in **ParaView**.
 
 Master 1 CHPS (High-Performance Computing and Simulation), Université de Perpignan Via Domitia,
 course *Outils pour la Visualisation* (2025–2026).
 
-<!--
 | Approximate solution (ParaView, N = 10) | Convergence study |
 |---|---|
 | ![Solution for N = 10 displayed in ParaView](figures/paraview_N10.png) | ![Error and time versus mesh size](figures/convergence.png) |
--->
 
 ## The problem
 
@@ -88,4 +84,4 @@ figures/              convergence plot, solution plot, ParaView screenshot
 
 ## Author
 
-Komlan Gagnon. MIT license, see LICENSE.
+Komlan Gagnon. MIT license, see [LICENSE](LICENSE).
