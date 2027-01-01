@@ -39,8 +39,8 @@ N = 100 from about 18 s to about 0.03 s on the same machine, with identical resu
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/poisson2d-hdf5-vtk.git
-cd poisson2d-hdf5-vtk
+git clone https://github.com/GAG-EZE/Poisson-2D.git
+cd Poisson-2D
 pip install -r requirements.txt
 
 python run_convergence.py      # solve, write results/resultats.hdf5, make the figures
